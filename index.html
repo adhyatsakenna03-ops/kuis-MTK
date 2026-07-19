@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kuis Interaktif</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<h1>KUIS INTERAKTIF</h1>
+
+<div class="progress">
+<div id="progressBar"></div>
+</div>
+
+<p id="nomorSoal">Soal 1 dari 15</p>
+
+<p id="timer">Sisa Waktu : 15:00</p>
+
+</div>
+
+<div class="card">
+
+<h2 id="soal"></h2>
+
+<textarea
+id="jawaban"
+placeholder="Tulis jawabanmu di sini..."
+></textarea>
+
+<div class="tombol">
+
+<button id="prev" onclick="sebelumnya()">
+⬅ Sebelumnya
+</button>
+
+<button id="next" onclick="selanjutnya()">
+Selanjutnya ➡
+</button>
+
+</div>
+
+</div>
+
+<div id="hasil" class="hasil" style="display:none;">
+
+<h2>🎉 Kuis Selesai</h2>
+
+<p id="nilai"></p>
+
+<button onclick="ulangKuis()">
+Ulangi Kuis
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
